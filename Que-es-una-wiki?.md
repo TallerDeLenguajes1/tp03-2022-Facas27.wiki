@@ -1,0 +1,2 @@
+
+Cada repositorio en tu instancia de GitHub  viene equipado con una sección para alojar documentación, llamada wiki. Puede usar el wiki de su repositorio para compartir contenido de formato largo sobre su proyecto, como cómo usarlo, cómo lo diseñó o sus principios básicos. 
