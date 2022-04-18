@@ -1,0 +1,1 @@
+La memoria dinamica es la por asi decirlo memoria flexible, en cambio la memoria estatica ya esta prefijada y no se puede cambiar. La memoria dinamica se usa en casos cuanto la cantidad de espacio necesario va variando a contrario  de la memoria estatica.
